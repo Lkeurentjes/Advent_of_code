@@ -8,6 +8,10 @@ In the Readme of every year there is some explanation of what is done and if the
 
 The codes are now always in python, seeing that was my best language when I started advent of code.
 
+### 2026
+- [day 1 - Dusty shed](2026/2026-01-Dusty_Shed)
+- [day 2 - Fulminating farmland](2026/2026-02-Fulminating_Farmland)
+
 ### 2025
 
 - [day 1 - Secret entrance](2025/2025-01-SecretEntrence)
@@ -21,6 +25,7 @@ The codes are now always in python, seeing that was my best language when I star
 - [day 9 - Movie Theater](2025/2025-09-MovieTheater)
 - [day 10 - Factory](2025/2025-10-Factory)
 - [day 11 - Reactor](2025/2025-11-Reactor)
+- [day 12 - Christmas tree farm](2025/2025-12-Christmas_Tree_Farm)
 
 ### 2024
 
@@ -100,7 +105,7 @@ The codes are now always in python, seeing that was my best language when I star
 - [day 18 - Lava Droplets](2022/2022-18Lava-droplets)
 - [day 19 - Geodes](2022/2022-19Geodes)
 - [day 20 - Encrypted](2022/2022-20Encrypted)
-- [day 21 - Monkey Math](2022/2022-21Monkey%20Math)
+- [day 21 - Monkey Math](<2022/2022-21Monkey%20Math>)
 - [day 22 - Monkey Map](2022/2022-22Monkey_Map) - Only part 1 finished
 - [day 23 - Plant the starfruit](2022/2022-23-plant-Starfruit)
 - [day 24 - Blizard Basin](2022/2022-24-Blizard-Basin)
